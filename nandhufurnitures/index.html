@@ -1,0 +1,2116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nandhu Furniture – Bangalore</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      :root {
+        --bg: #000;
+        --bg2: #0a0a0a;
+        --bg3: #111;
+        --gold: #c8923a;
+        --gold2: #e8b96a;
+        --gold3: #f5d08a;
+        --cream: #f5ede0;
+        --text: #e8ddd0;
+        --muted: #8a7a6a;
+        --border: rgba(200, 146, 58, 0.22);
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Cormorant Garamond", serif;
+        overflow-x: hidden;
+        margin-top: 80px;
+      }
+      ::-webkit-scrollbar {
+        width: 5px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0a0a0a;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--gold);
+        border-radius: 3px;
+      }
+
+      /* NAV */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        padding: 16px 60px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: rgba(0, 0, 0, 0.88);
+        backdrop-filter: blur(24px);
+        border-bottom: 1px solid var(--border);
+      }
+      .logo-wrap {
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        text-decoration: none;
+      }
+      .logo-svg {
+        width: 50px;
+        height: 50px;
+        flex-shrink: 0;
+        animation: logoPulse 3s ease-in-out infinite;
+      }
+      @keyframes logoPulse {
+        0%,
+        100% {
+          filter: drop-shadow(0 0 6px rgba(200, 146, 58, 0.4));
+        }
+        50% {
+          filter: drop-shadow(0 0 18px rgba(200, 146, 58, 0.8));
+        }
+      }
+      .logo-name {
+        font-family: "Playfair Display", serif;
+        font-size: 1.35rem;
+        font-weight: 700;
+        color: var(--gold2);
+        letter-spacing: 2px;
+        line-height: 1;
+        display: block;
+      }
+      .logo-sub {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.5rem;
+        font-weight: 300;
+        color: var(--muted);
+        letter-spacing: 5px;
+        text-transform: uppercase;
+        margin-top: 4px;
+        display: block;
+      }
+      .nav-links {
+        display: flex;
+        gap: 36px;
+        list-style: none;
+      }
+      .nav-links a {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.72rem;
+        font-weight: 400;
+        color: var(--muted);
+        text-decoration: none;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        transition: color 0.3s;
+        position: relative;
+      }
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 0;
+        height: 1px;
+        background: var(--gold);
+        transition: width 0.3s;
+      }
+      .nav-links a:hover {
+        color: var(--gold2);
+      }
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+      .nav-soc{
+        display: flex;
+        flex-direction: row;
+        gap: 5px;
+        /* border: 1px solid red; */
+        .nav-cta {
+          font-family: "Montserrat", sans-serif;
+          font-size: 1.5rem;
+          font-weight: 500;
+          letter-spacing: 3px;
+          text-transform: uppercase;
+          padding: 2px;
+          /* border: 1px solid var(--gold); */
+          color: var(--gold);
+          background: transparent;
+          cursor: pointer;
+          transition: all 0.3s;
+          text-decoration: none;
+          border-radius: 10px;
+        }
+      }
+      .nav-cta:hover {
+        background: var(--gold);
+        color: #000;
+      }
+      .nav-soc{
+        display: flex;
+        gap: 10px;
+      }
+
+      /* HERO */
+      #hero {
+        position: relative;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .hero-img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        z-index: 0;
+        transition: transform 8s ease;
+      }
+      #hero:hover .hero-img {
+        transform: scale(1.04);
+      }
+      .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          135deg,
+          rgba(0, 0, 0, 0.84) 0%,
+          rgba(0, 0, 0, 0.52) 50%,
+          rgba(0, 0, 0, 0.76) 100%
+        );
+        z-index: 1;
+      }
+      .hero-grain {
+        position: absolute;
+        inset: 0;
+        opacity: 0.035;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        background-size: 150px;
+        z-index: 2;
+      }
+      .hero-content {
+        position: relative;
+        z-index: 3;
+        text-align: center;
+        padding: 0 24px;
+        max-width: 900px;
+      }
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 22px;
+        border: 1px solid var(--border);
+        background: rgba(200, 146, 58, 0.08);
+        margin-bottom: 28px;
+        opacity: 0;
+        animation: fadeUp 0.8s 0.2s forwards;
+      }
+      .hero-badge span {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.6rem;
+        letter-spacing: 5px;
+        text-transform: uppercase;
+        color: var(--gold);
+      }
+      .hero-dot {
+        width: 5px;
+        height: 5px;
+        background: var(--gold);
+        border-radius: 50%;
+        animation: dotPulse 2s infinite;
+      }
+      @keyframes dotPulse {
+        0%,
+        100% {
+          opacity: 0.4;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.3);
+        }
+      }
+      .hero-title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(3rem, 7.5vw, 6.5rem);
+        font-weight: 900;
+        line-height: 1;
+        color: var(--cream);
+        margin-bottom: 16px;
+        opacity: 0;
+        animation: fadeUp 0.9s 0.4s forwards;
+      }
+      .hero-title em {
+        color: var(--gold2);
+        font-style: italic;
+        display: block;
+      }
+      .hero-sub {
+        font-size: clamp(1rem, 2vw, 1.4rem);
+        color: rgba(255, 255, 255, 0.52);
+        font-weight: 300;
+        letter-spacing: 1px;
+        margin-bottom: 46px;
+        opacity: 0;
+        animation: fadeUp 0.9s 0.6s forwards;
+      }
+      .hero-btns {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+        flex-wrap: wrap;
+        opacity: 0;
+        animation: fadeUp 0.9s 0.8s forwards;
+      }
+      .btn-gold {
+        padding: 14px 44px;
+        background: var(--gold);
+        color: #000;
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        border: none;
+        cursor: pointer;
+        transition: all 0.35s;
+        text-decoration: none;
+        display: inline-block;
+      }
+      .btn-gold:hover {
+        background: var(--gold2);
+        transform: translateY(-3px);
+        box-shadow: 0 16px 40px rgba(200, 146, 58, 0.4);
+      }
+      .btn-ghost {
+        padding: 14px 44px;
+        background: transparent;
+        color: var(--cream);
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.72rem;
+        font-weight: 400;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        cursor: pointer;
+        transition: all 0.35s;
+        text-decoration: none;
+        display: inline-block;
+      }
+      .btn-ghost:hover {
+        border-color: var(--gold);
+        color: var(--gold);
+        transform: translateY(-3px);
+      }
+      .hero-scroll {
+        position: absolute;
+        bottom: 32px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 3;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        opacity: 0;
+        animation: fadeIn 1s 1.3s forwards;
+      }
+      .hero-scroll p {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.52rem;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.35);
+      }
+      .scroll-bar {
+        width: 1px;
+        height: 50px;
+        background: linear-gradient(to bottom, var(--gold), transparent);
+        animation: scrollAnim 2s ease-in-out infinite;
+      }
+      @keyframes scrollAnim {
+        0% {
+          transform: scaleY(0);
+          transform-origin: top;
+        }
+        50% {
+          transform: scaleY(1);
+          transform-origin: top;
+        }
+        51% {
+          transform-origin: bottom;
+        }
+        100% {
+          transform: scaleY(0);
+          transform-origin: bottom;
+        }
+      }
+
+      /* TICKER */
+      #ticker {
+        background: var(--bg3);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+        overflow: hidden;
+      }
+      .ticker-inner {
+        display: flex;
+        width: max-content;
+        animation: tickerMove 28s linear infinite;
+      }
+      .ticker-item {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 14px 36px;
+        white-space: nowrap;
+      }
+      .t-dot {
+        width: 5px;
+        height: 5px;
+        background: var(--gold);
+        border-radius: 50%;
+        flex-shrink: 0;
+      }
+      .t-text {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.6rem;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      @keyframes tickerMove {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      /* SECTIONS */
+      section {
+        padding: 100px 60px;
+      }
+      .s-label {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.58rem;
+        letter-spacing: 7px;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 14px;
+      }
+      .s-title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 700;
+        color: var(--cream);
+        line-height: 1.15;
+      }
+      .s-title em {
+        color: var(--gold2);
+        font-style: italic;
+      }
+      .s-div {
+        width: 56px;
+        height: 2px;
+        background: linear-gradient(to right, var(--gold), transparent);
+        margin: 20px 0 30px;
+      }
+
+      /* ABOUT */
+      #about {
+        background: var(--bg2);
+      }
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .about-imgs {
+        position: relative;
+        height: 560px;
+      }
+      .img-main {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 72%;
+        height: 80%;
+        object-fit: cover;
+        border: 1px solid var(--border);
+        display: block;
+      }
+      .img-sub {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 54%;
+        height: 52%;
+        object-fit: cover;
+        border: 3px solid var(--bg2);
+        display: block;
+      }
+      .about-badge {
+        position: absolute;
+        bottom: 50px;
+        left: 8px;
+        background: var(--gold);
+        color: #000;
+        padding: 16px 20px;
+        z-index: 4;
+      }
+      .ab-num {
+        font-family: "Playfair Display", serif;
+        font-size: 2rem;
+        font-weight: 900;
+        line-height: 1;
+      }
+      .ab-txt {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.52rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        font-weight: 600;
+        margin-top: 2px;
+      }
+      .about-text p {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.12rem;
+        line-height: 1.95;
+        color: var(--muted);
+        margin-bottom: 18px;
+        font-weight: 300;
+      }
+      .about-text p strong {
+        color: var(--gold2);
+        font-weight: 600;
+      }
+      .stats-row {
+        display: flex;
+        gap: 40px;
+        margin-top: 36px;
+        padding-top: 32px;
+        border-top: 1px solid var(--border);
+      }
+      .stat-num {
+        font-family: "Playfair Display", serif;
+        font-size: 2.4rem;
+        font-weight: 900;
+        color: var(--gold);
+        line-height: 1;
+      }
+      .stat-lbl {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.52rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-top: 4px;
+      }
+
+      /* PRODUCTS */
+      #products {
+        background: var(--bg);
+      }
+      .prod-head {
+        text-align: center;
+        margin-bottom: 60px;
+      }
+      .prod-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 340px 280px;
+        gap: 3px;
+        max-width: 1350px;
+        margin: 0 auto;
+      }
+      .prod-card {
+        position: relative;
+        overflow: hidden;
+        cursor: pointer;
+        background: #0d0d0d;
+      }
+      .prod-card:first-child {
+        grid-column: 1;
+        grid-row: 1/3;
+      }
+      .prod-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      }
+      .prod-card:hover img {
+        transform: scale(1.08);
+      }
+      .prod-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.9) 0%,
+          rgba(0, 0, 0, 0.08) 55%,
+          transparent 100%
+        );
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 24px;
+      }
+      .prod-name {
+        font-family: "Playfair Display", serif;
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #fff;
+      }
+      .prod-sub {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.56rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-top: 4px;
+      }
+      .prod-card::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border: 0 solid var(--gold);
+        z-index: 3;
+        transition: border-width 0.35s;
+        pointer-events: none;
+      }
+      .prod-card:hover::after {
+        border-width: 2px;
+      }
+      .prod-tag {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        z-index: 5;
+        background: var(--gold);
+        color: #000;
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.5rem;
+        font-weight: 700;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        padding: 5px 11px;
+        opacity: 0;
+        transform: translateY(-6px);
+        transition: all 0.35s;
+      }
+      .prod-card:hover .prod-tag {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* GALLERY */
+      #gallery {
+        background: var(--bg3);
+        padding: 80px 0;
+      }
+      .gal-head {
+        text-align: center;
+        margin-bottom: 44px;
+        padding: 0 60px;
+      }
+      .gal-track {
+        display: flex;
+        gap: 4px;
+        width: max-content;
+        animation: galMove 36s linear infinite;
+      }
+      .gal-track:hover {
+        animation-play-state: paused;
+      }
+      .gal-item {
+        position: relative;
+        overflow: hidden;
+        flex-shrink: 0;
+        width: 300px;
+        height: 210px;
+      }
+      .gal-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.5s;
+      }
+      .gal-item:hover img {
+        transform: scale(1.1);
+      }
+      .gal-label {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.82), transparent);
+        padding: 14px 15px;
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.55rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--gold);
+      }
+      @keyframes galMove {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      /* WHY */
+      #why {
+        background: var(--bg2);
+      }
+      .why-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 90px;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .why-img-wrap {
+        position: relative;
+      }
+      .why-img {
+        width: 100%;
+        aspect-ratio: 4/5;
+        object-fit: cover;
+        border: 1px solid var(--border);
+        display: block;
+      }
+      .why-badge {
+        position: absolute;
+        bottom: -26px;
+        right: -26px;
+        background: var(--bg);
+        border: 1px solid var(--border);
+        padding: 26px;
+        text-align: center;
+      }
+      .wb-num {
+        font-family: "Playfair Display", serif;
+        font-size: 2.6rem;
+        font-weight: 900;
+        color: var(--gold);
+        line-height: 1;
+      }
+      .wb-txt {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.5rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-top: 4px;
+      }
+      .features {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        margin-top: 36px;
+      }
+      .feat {
+        display: flex;
+        gap: 18px;
+        align-items: flex-start;
+        padding: 20px;
+        border-left: 2px solid transparent;
+        transition: all 0.3s;
+      }
+      .feat:hover {
+        background: rgba(200, 146, 58, 0.045);
+        border-left-color: var(--gold);
+      }
+      .f-icon {
+        width: 42px;
+        height: 42px;
+        border: 1px solid var(--gold);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .f-icon svg {
+        width: 20px;
+        height: 20px;
+        stroke: var(--gold);
+        fill: none;
+        stroke-width: 1.5;
+      }
+      .f-title {
+        font-family: "Playfair Display", serif;
+        font-size: 1.05rem;
+        color: var(--cream);
+        margin-bottom: 5px;
+      }
+      .f-desc {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 0.93rem;
+        color: var(--muted);
+        line-height: 1.7;
+        font-weight: 300;
+      }
+
+      /* TESTIMONIALS */
+      #testi {
+        background: var(--bg);
+      }
+      .testi-head {
+        text-align: center;
+        margin-bottom: 52px;
+      }
+      .testi-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .t-card {
+        background: var(--bg3);
+        border: 1px solid var(--border);
+        padding: 30px;
+        position: relative;
+        transition:
+          transform 0.35s,
+          border-color 0.35s;
+      }
+      .t-card:hover {
+        transform: translateY(-5px);
+        border-color: var(--gold);
+      }
+      .t-q {
+        font-family: "Playfair Display", serif;
+        font-size: 4rem;
+        color: var(--gold);
+        opacity: 0.18;
+        position: absolute;
+        top: -6px;
+        left: 16px;
+        line-height: 1;
+      }
+      .t-stars {
+        color: var(--gold);
+        font-size: 0.78rem;
+        margin-bottom: 12px;
+      }
+      .t-text {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.06rem;
+        line-height: 1.85;
+        color: var(--text);
+        font-weight: 300;
+        margin-bottom: 20px;
+        margin-top: 16px;
+      }
+      .t-author {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        border-top: 1px solid var(--border);
+        padding-top: 14px;
+      }
+      .t-av {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--gold), #4a3010);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Playfair Display", serif;
+        font-size: 1rem;
+        color: #000;
+        font-weight: 700;
+        flex-shrink: 0;
+      }
+      .t-name {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.7rem;
+        font-weight: 500;
+        color: var(--cream);
+      }
+      .t-loc {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.54rem;
+        color: var(--muted);
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+
+      /* CONTACT */
+      #contact {
+        background: var(--bg2);
+      }
+      .contact-wrap {
+        display: grid;
+        grid-template-columns: 1fr 1.3fr;
+        gap: 80px;
+        max-width: 1200px;
+        margin: 48px auto 0;
+      }
+      .c-img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border: 1px solid var(--border);
+        margin-bottom: 30px;
+        display: block;
+      }
+      .c-items {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+      .c-item {
+        display: flex;
+        gap: 15px;
+        align-items: flex-start;
+      }
+      .c-icon {
+        width: 42px;
+        height: 42px;
+        border: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .c-icon svg {
+        width: 18px;
+        height: 18px;
+        stroke: var(--gold);
+        fill: none;
+        stroke-width: 1.5;
+      }
+      .c-icon a{
+          font-size: 1rem;
+          /* font-weight: 200; */
+          /* letter-spacing: 3px; */
+          text-transform: uppercase;
+          /* padding: 2px; */
+          /* border: 1px solid var(--gold); */
+          color: var(--gold);
+          background: transparent;
+          /* cursor: pointer; */
+          transition: all 0.3s;
+          text-decoration: none;
+          /* border-radius: 10px; */
+
+      }
+      .c-lbl {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.52rem;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 5px;
+      }
+      .c-val {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1rem;
+        color: var(--text);
+        line-height: 1.65;
+        font-weight: 300;
+      }
+      .c-val a {
+        color: var(--gold2);
+        text-decoration: none;
+      }
+      .c-val a:hover {
+        text-decoration: underline;
+      }
+      .cf {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+      .f-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+      }
+      .fg {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+      }
+      .fg label {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.53rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .fg input,
+      .fg textarea,
+      .fg select {
+        background: rgba(255, 255, 255, 0.025);
+        border: 1px solid var(--border);
+        padding: 12px 14px;
+        color: var(--text);
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1rem;
+        outline: none;
+        transition: border-color 0.3s;
+        resize: none;
+        width: 100%;
+      }
+      .fg input:focus,
+      .fg textarea:focus,
+      .fg select:focus {
+        border-color: var(--gold);
+      }
+      .fg select option {
+        background: #111;
+      }
+      .fg textarea {
+        min-height: 110px;
+      }
+      .btn-sub {
+        align-self: flex-start;
+        padding: 13px 44px;
+        background: var(--gold);
+        color: #000;
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.68rem;
+        font-weight: 600;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        border: none;
+        cursor: pointer;
+        transition: all 0.35s;
+      }
+      .btn-sub:hover {
+        background: var(--gold2);
+        transform: translateY(-2px);
+        box-shadow: 0 12px 36px rgba(200, 146, 58, 0.35);
+      }
+      #fmsg {
+        display: none;
+        color: var(--gold2);
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.65rem;
+        letter-spacing: 2px;
+        padding: 8px 0;
+      }
+
+      /* FOOTER */
+      footer {
+        background: #050505;
+        border-top: 1px solid var(--border);
+        padding: 62px 60px 26px;
+      }
+      .ft {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 50px;
+        margin-bottom: 46px;
+      }
+      .fb p {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 0.94rem;
+        color: var(--muted);
+        line-height: 1.8;
+        font-weight: 300;
+        max-width: 300px;
+        margin-top: 14px;
+      }
+      .fc h5 {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.54rem;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 17px;
+      }
+      .fc ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+      }
+      .fc ul li a {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 0.97rem;
+        color: var(--muted);
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      .fc ul li a:hover {
+        color: var(--gold2);
+      }
+      .fb-bot {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 22px;
+        border-top: 1px solid var(--border);
+      }
+      .fb-bot p {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.54rem;
+        letter-spacing: 2px;
+        color: var(--muted);
+      }
+      .fb-bot span {
+        color: var(--gold);
+      }
+
+      /* ANIMATIONS */
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(26px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      .reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.75s ease,
+          transform 0.75s ease;
+      }
+      .rl {
+        opacity: 0;
+        transform: translateX(-32px);
+        transition:
+          opacity 0.75s ease,
+          transform 0.75s ease;
+      }
+      .rr {
+        opacity: 0;
+        transform: translateX(32px);
+        transition:
+          opacity 0.75s ease,
+          transform 0.75s ease;
+      }
+      .reveal.on,
+      .rl.on,
+      .rr.on {
+        opacity: 1;
+        transform: none;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 1100px) {
+        nav {
+          padding: 14px 24px;
+        }
+        section {
+          padding: 64px 24px;
+        }
+        .about-grid,
+        .why-grid,
+        .contact-wrap {
+          grid-template-columns: 1fr;
+          gap: 44px;
+        }
+        .about-imgs {
+          height: 360px;
+        }
+        .prod-grid {
+          grid-template-columns: 1fr 1fr;
+          grid-template-rows: auto;
+        }
+        .prod-card:first-child {
+          grid-column: auto;
+          grid-row: auto;
+        }
+        .testi-grid {
+          grid-template-columns: 1fr;
+        }
+        .ft {
+          grid-template-columns: 1fr 1fr;
+          gap: 36px;
+        }
+        .why-badge {
+          right: 0;
+          bottom: -16px;
+        }
+      }
+      @media (max-width: 700px) {
+        .nav-links {
+          display: none;
+        }
+        .nav-soc, .nav-cta{
+          display: flex;
+
+        }
+        .nav-cta:hover{
+          display: none;
+        }
+      
+        .prod-grid {
+          grid-template-columns: 1fr;
+        }
+        .f-row {
+          grid-template-columns: 1fr;
+        }
+        .stats-row {
+          gap: 22px;
+        }
+        footer {
+          padding: 40px 18px 18px;
+        }
+        .ft {
+          grid-template-columns: 1fr;
+        }
+        .about-imgs {
+          height: 260px;
+        }
+        section {
+          padding: 52px 18px;
+        }
+        .hero-title {
+          font-size: 2.8rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ══ NAV ══ -->
+    <nav>
+      <a class="logo-wrap" href="#">
+        <svg
+          class="logo-svg"
+          width="50"
+          height="50"
+          viewBox="0 0 54 54"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <defs>
+            <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f5d08a" />
+              <stop offset="100%" stop-color="#c8923a" />
+            </linearGradient>
+          </defs>
+          <polygon
+            points="27,2 51,15 51,39 27,52 3,39 3,15"
+            fill="none"
+            stroke="url(#lg1)"
+            stroke-width="1.3"
+          />
+          <polygon
+            points="27,8 46,18 46,36 27,46 8,36 8,18"
+            fill="none"
+            stroke="url(#lg1)"
+            stroke-width=".5"
+            opacity=".35"
+          />
+          <rect x="11" y="21" width="32" height="5" rx="1.5" fill="url(#lg1)" />
+          <rect
+            x="14"
+            y="26"
+            width="4"
+            height="12"
+            rx="1.5"
+            fill="url(#lg1)"
+            opacity=".85"
+          />
+          <rect
+            x="36"
+            y="26"
+            width="4"
+            height="12"
+            rx="1.5"
+            fill="url(#lg1)"
+            opacity=".85"
+          />
+          <polygon
+            points="27,9 30.5,14 27,19 23.5,14"
+            fill="url(#lg1)"
+            opacity=".6"
+          />
+        </svg>
+        <div>
+          <span class="logo-name">NANDHU FURNITURE</span>
+          <span class="logo-sub">Bangalore · Premium Craftsmanship</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Collections</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#why">Craftsmanship</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-soc">
+        <a
+          class="nav-cta"
+          href=" https://www.instagram.com/nandhu_furniture?igsh=MXVvMm5yMTJ1NWRnaQ==&utm_source=ig_contact_invite"
+          target="_blank"
+          ><i class="fa-brands fa-instagram"></i
+        ></a>
+        <a
+          class="nav-cta"
+          href="https://youtube.com/@nandhu8853?si=i3WPSWqm2fZhvkGg"
+          target="_blank"
+          ><i class="fa-brands fa-youtube"></i
+        ></a>
+      </div>
+    </nav>
+
+    <!-- ══ HERO ══ -->
+    <section id="hero">
+      <img
+        class="hero-img"
+        src="https://images.unsplash.com/photo-1680503397107-475907e4f3e3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        alt="Luxury living room sofa"
+      />
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <div class="hero-dot"></div>
+          <span>Bangalore's Finest Furniture Atelier</span>
+        </div>
+        <h1 class="hero-title">
+          Furniture That Turns Houses
+          <em>Into Homes</em>
+        </h1>
+        <p class="hero-sub">
+          Crafted with soul &nbsp;·&nbsp; Designed for living &nbsp;·&nbsp;
+          Built to last
+        </p>
+        <div class="hero-btns">
+          <a class="btn-gold" href="#products">Explore Collections</a>
+          <!-- <a class="btn-ghost" href="#contact">Request a Quote</a> -->
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <p>Scroll</p>
+        <div class="scroll-bar"></div>
+      </div>
+    </section>
+
+    <!-- ══ TICKER ══ -->
+    <div id="ticker">
+      <div class="ticker-inner">
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Premium Teak Wood</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Custom Designs Available</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Sofas &amp; Sectionals</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Dining Collections</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Bedroom Furniture</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Free Delivery · Bangalore</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">500+ Happy Customers</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Handcrafted with Care</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Wardrobes &amp; Storage</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Premium Sheesham Wood</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Premium Teak Wood</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Custom Designs Available</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Sofas &amp; Sectionals</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Dining Collections</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Bedroom Furniture</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Free Delivery · Bangalore</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">500+ Happy Customers</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Handcrafted with Care</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Wardrobes &amp; Storage</span>
+        </div>
+        <div class="ticker-item">
+          <div class="t-dot"></div>
+          <span class="t-text">Premium Sheesham Wood</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ ABOUT ══ -->
+    <section id="about">
+      <div class="about-grid">
+        <div class="about-imgs rl">
+          <img
+            class="img-main"
+            src="https://images.unsplash.com/photo-1487015307662-6ce6210680f1?q=80&w=985&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Wooden furniture craftsmanship"
+          />
+          <img
+            class="img-sub"
+            src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=600&q=80&auto=format&fit=crop"
+            alt="Premium dining table"
+          />
+          <div class="about-badge">
+            <div class="ab-num">500+</div>
+            <div class="ab-txt">Happy Clients</div>
+          </div>
+        </div>
+        <div class="rr">
+          <p class="s-label">Our Story</p>
+          <h2 class="s-title">Where Wood Meets <em>Artistry</em></h2>
+          <div class="s-div"></div>
+          <div class="about-text">
+            <p>
+              At <strong>Nandhu Furniture</strong>, we believe furniture is more
+              than just wood and fabric — it's a part of your everyday life.
+              From elegant dining tables to comfortable sofas and durable
+              bedroom furniture, every piece is thoughtfully designed to combine
+              style, comfort, and long-lasting quality.
+            </p>
+            <p>
+              With skilled craftsmanship, premium materials, and a deep
+              understanding of modern living, we create furniture that enhances
+              your space and reflects your personality.
+              <strong>Trusted by hundreds of happy customers</strong>, we are
+              committed to delivering value, reliability, and timeless designs
+              for every home.
+            </p>
+          </div>
+          <div class="stats-row">
+            <div>
+              <div class="stat-num" data-target="500">0+</div>
+              <div class="stat-lbl">Happy Clients</div>
+            </div>
+            <div>
+              <div class="stat-num" data-target="12">0+</div>
+              <div class="stat-lbl">Years Exp.</div>
+            </div>
+            <div>
+              <div class="stat-num" data-target="50">0+</div>
+              <div class="stat-lbl">Styles</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ PRODUCTS ══ -->
+    <section id="products">
+      <div class="prod-head reveal">
+        <p class="s-label">Our Collections</p>
+        <h2 class="s-title">Handpicked <em>Masterpieces</em></h2>
+      </div>
+      <div class="prod-grid">
+        <div class="prod-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1722349674028-a148f4364e43?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Luxury Sofa"
+          />
+          <div class="prod-overlay">
+            <div class="prod-name">Wardrobes</div>
+            <div class="prod-sub">Organised Elegance</div>
+          </div>
+          <div class="prod-tag">Bestseller</div>
+        </div>
+        <div class="prod-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=700&q=80&auto=format&fit=crop"
+            alt="Dining Table"
+          />
+          <div class="prod-overlay">
+            <div class="prod-name">Dining Tables</div>
+            <div class="prod-sub">Gather in Style</div>
+          </div>
+          <div class="prod-tag">Popular</div>
+        </div>
+        <div class="prod-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=700&q=80&auto=format&fit=crop"
+            alt="Premium Chair"
+          />
+          <div class="prod-overlay">
+            <div class="prod-name">Premium Chairs</div>
+            <div class="prod-sub">Sit in Elegance</div>
+          </div>
+          <div class="prod-tag">New</div>
+        </div>
+        <div class="prod-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=700&q=80&auto=format&fit=crop"
+            alt="Bedroom Set"
+          />
+          <div class="prod-overlay">
+            <div class="prod-name">Bedroom Sets</div>
+            <div class="prod-sub">Rest in Luxury</div>
+          </div>
+          <div class="prod-tag">Trending</div>
+        </div>
+        <div class="prod-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1759722665621-7ae933accb69?q=80&w=1560&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Wardrobe"
+          />
+          <div class="prod-overlay">
+            <div class="prod-name">Luxury Sofas</div>
+            <div class="prod-sub">Comfort Redifined</div>
+
+            <!-- <div class="prod-name">Wardrobes</div>
+            <div class="prod-sub">Organised Elegance</div> -->
+          </div>
+          <div class="prod-tag">Custom</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ GALLERY ══ -->
+    <section id="gallery">
+      <div class="gal-head reveal">
+        <p class="s-label">Our Work</p>
+        <h2 class="s-title">A Glimpse of <em>Our Craft</em></h2>
+      </div>
+      <div style="overflow: hidden">
+        <div class="gal-track">
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1654506012740-09321c969dc2?q=80&w=2832&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Sofa"
+            />
+            <div class="gal-label">Living Room</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1758977403403-c51ef509e788?q=80&w=1560&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Dining"
+            />
+            <div class="gal-label">Dining</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1640912744459-0aea6e0b1bd5?q=80&w=2832&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Bedroom"
+            />
+            <div class="gal-label">Bedroom</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1733764682545-40c0c659cd29?q=80&w=356&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Wood Craft"
+            />
+            <div class="gal-label">Wood Craft</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1722268994698-b85790171832?q=80&w=1977&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Chair"
+            />
+            <div class="gal-label">Chairs</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=380&q=75&auto=format&fit=crop"
+              alt="Table"
+            />
+            <div class="gal-label">Tables</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1672137233327-37b0c1049e77?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Wardrobe"
+            />
+            <div class="gal-label">Wardrobes</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=380&q=75&auto=format&fit=crop"
+              alt="Interior"
+            />
+            <div class="gal-label">Interiors</div>
+          </div>
+          <!-- duplicate for seamless loop -->
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1654506012740-09321c969dc2?q=80&w=2832&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Sofa"
+            />
+            <div class="gal-label">Living Room</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1758977403403-c51ef509e788?q=80&w=1560&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Dining"
+            />
+            <div class="gal-label">Dining</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1640912744459-0aea6e0b1bd5?q=80&w=2832&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Bedroom"
+            />
+            <div class="gal-label">Bedroom</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1733764682545-40c0c659cd29?q=80&w=356&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Wood Craft"
+            />
+            <div class="gal-label">Wood Craft</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1722268994698-b85790171832?q=80&w=1977&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Chair"
+            />
+            <div class="gal-label">Chairs</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=380&q=75&auto=format&fit=crop"
+              alt="Table"
+            />
+            <div class="gal-label">Tables</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1672137233327-37b0c1049e77?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Wardrobe"
+            />
+            <div class="gal-label">Wardrobes</div>
+          </div>
+          <div class="gal-item">
+            <img
+              src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=380&q=75&auto=format&fit=crop"
+              alt="Interior"
+            />
+            <div class="gal-label">Interiors</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ WHY ══ -->
+    <section id="why">
+      <div class="why-grid">
+        <div class="why-img-wrap rl">
+          <img
+            class="why-img"
+            src="https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Furniture craftsmanship Bangalore"
+          />
+          <div class="why-badge">
+            <div class="wb-num">12+</div>
+            <div class="wb-txt">Years of<br />Excellence</div>
+          </div>
+        </div>
+        <div class="rr">
+          <p class="s-label">Why Choose Us</p>
+          <h2 class="s-title">The Art of <em>Fine Craft</em></h2>
+          <div class="s-div"></div>
+          <div class="features">
+            <div class="feat">
+              <div class="f-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                  <path d="M2 17l10 5 10-5" />
+                  <path d="M2 12l10 5 10-5" />
+                </svg>
+              </div>
+              <div>
+                <div class="f-title">Premium Materials</div>
+                <p class="f-desc">
+                  We source only the finest teak, sheesham, and engineered wood
+                  — ensuring your furniture stands the test of time.
+                </p>
+              </div>
+            </div>
+            <div class="feat">
+              <div class="f-icon">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="3" />
+                  <path
+                    d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="f-title">Custom Craftsmanship</div>
+                <p class="f-desc">
+                  Every piece tailored to your vision — from dimensions to
+                  finish, we bring your dream furniture to life.
+                </p>
+              </div>
+            </div>
+            <div class="feat">
+              <div class="f-icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="f-title">Made with Love</div>
+                <p class="f-desc">
+                  Our master craftsmen pour years of expertise and care into
+                  every joint, curve, and finish of each piece.
+                </p>
+              </div>
+            </div>
+            <div class="feat">
+              <div class="f-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <div>
+                <div class="f-title">Trusted &amp; Reliable</div>
+                <p class="f-desc">
+                  Backed by hundreds of satisfied customers in Bangalore, our
+                  reputation for quality speaks for itself.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ TESTIMONIALS ══ -->
+    <section id="testi">
+      <div class="testi-head reveal">
+        <p class="s-label">Testimonials</p>
+        <h2 class="s-title">What Our <em>Clients Say</em></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="t-card reveal">
+          <div class="t-q">"</div>
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">
+            Absolutely stunning dining table! The craftsmanship is extraordinary
+            — solid teak, flawless finish. Nandhu Furniture transformed our
+            dining room completely. Worth every rupee.
+          </p>
+          <div class="t-author">
+            <div class="t-av">R</div>
+            <div>
+              <div class="t-name">Rajesh Murthy</div>
+              <div class="t-loc">Whitefield, Bangalore</div>
+            </div>
+          </div>
+        </div>
+        <div class="t-card reveal">
+          <div class="t-q">"</div>
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">
+            We furnished our entire home here. From bedroom set to wardrobe —
+            everything is perfect. The team was professional and delivery was
+            right on time. Highly recommended!
+          </p>
+          <div class="t-author">
+            <div class="t-av">P</div>
+            <div>
+              <div class="t-name">Priya Sharma</div>
+              <div class="t-loc">Koramangala, Bangalore</div>
+            </div>
+          </div>
+        </div>
+        <div class="t-card reveal">
+          <div class="t-q">"</div>
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">
+            The custom sofa they built is incredible — exact dimensions, premium
+            fabric, so comfortable. Everyone who visits asks where we got it.
+            Nandhu Furniture is simply the best!
+          </p>
+          <div class="t-author">
+            <div class="t-av">A</div>
+            <div>
+              <div class="t-name">Arun Kumar</div>
+              <div class="t-loc">Marathahalli, Bangalore</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ CONTACT ══ -->
+    <section id="contact">
+      <div style="max-width: 1200px; margin: 0 auto">
+        <p class="s-label reveal">Get In Touch</p>
+        <h2 class="s-title reveal">Let's Build Your <em>Dream Space</em></h2>
+        <div class="s-div reveal"></div>
+        <div class="contact-wrap">
+          <div class="rl">
+            <img
+              class="c-img"
+              src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=700&q=80&auto=format&fit=crop"
+              alt="Nandhu Furniture showroom Bangalore"
+            />
+            <div class="c-items">
+              <div class="c-item">
+                <div class="c-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="c-lbl">Visit Our Showroom</div>
+                  <div class="c-val">
+                    No 14/2 Puttaswami Building,<br />Behind Muneshwara Swami
+                    Temple,<br />Cheemasandra Lake Road, Virgonagar Post,<br />Bangalore
+                    – 560049
+                  </div>
+                </div>
+              </div>
+              <div class="c-item">
+                <div class="c-icon">
+                  <a
+                  href="https://www.instagram.com/nandhu_furniture?igsh=MXVvMm5yMTJ1NWRnaQ==&utm_source=ig_contact_invite"
+                  target="_blank"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+                </div>
+                <div>
+                  <div class="c-lbl">DM us on</div>
+                  <div class="c-val">
+                    <a href="https://www.instagram.com/nandhu_furniture?igsh=MXVvMm5yMTJ1NWRnaQ==&utm_source=ig_contact_invite" target="_blank">Instagram</a>
+                  </div>
+                </div>
+              </div>
+              <div class="c-item">
+                <div class="c-icon">
+                  <a
+                  href="https://youtube.com/@nandhu8853?si=i3WPSWqm2fZhvkGg"
+                  target="_blank"
+                  ><i class="fa-brands fa-youtube"></i
+                ></a>
+                </div>
+                <div>
+                  <div class="c-lbl">Check us out on</div>
+                  <div class="c-val">
+                    <a href="https://youtube.com/@nandhu8853?si=i3WPSWqm2fZhvkGg" target="_blank">Youtube</a>
+                  </div>
+                </div>
+              </div>
+              <div class="c-item">
+                <div class="c-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <div class="c-lbl">Call / WhatsApp</div>
+                  <div class="c-val">
+                    <a href="tel:9035849570">+91 90358 49570</a>
+                  </div>
+                </div>
+              </div>
+              <div class="c-item">
+                <div class="c-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="c-lbl">Email Us</div>
+                  <div class="c-val">
+                    <a href="mailto:nandhuengg8853@gmail.com"
+                      >nandhuengg8853@gmail.com</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="c-item">
+                <div class="c-icon">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="c-lbl">Working Hours</div>
+                  <div class="c-val">
+                    Mon – Sat: 9:00 AM – 7:00 PM<br />Sunday: 10:00 AM – 5:00 PM
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+          <!-- <form class="cf rr" onsubmit="handleSubmit(event)">
+            <div class="f-row">
+              <div class="fg">
+                <label>Full Name</label
+                ><input type="text" placeholder="Your Name" required />
+              </div>
+              <div class="fg">
+                <label>Phone</label
+                ><input type="tel" placeholder="+91 XXXXX XXXXX" />
+              </div>
+            </div>
+            <div class="fg">
+              <label>Email Address</label
+              ><input type="email" placeholder="your@email.com" />
+            </div>
+            <div class="fg">
+              <label>I'm Interested In</label>
+              <select>
+                <option value="">Select a Category</option>
+                <option>Sofa / Sectional</option>
+                <option>Dining Table &amp; Chairs</option>
+                <option>Bedroom Set</option>
+                <option>Wardrobe</option>
+                <option>Custom Furniture</option>
+                <option>Complete Home Furniture</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label>Message</label
+              ><textarea
+                placeholder="Tell us your requirements, dimensions, wood preference..."
+              ></textarea>
+            </div>
+            <button type="submit" class="btn-sub">Send Enquiry →</button>
+            <div id="fmsg">✓ Thank you! We'll contact you within 24 hours.</div>
+          </form> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+      <div class="ft">
+        <div class="fb">
+          <a class="logo-wrap" href="#">
+            <svg
+              width="42"
+              height="42"
+              viewBox="0 0 54 54"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <polygon
+                points="27,2 51,15 51,39 27,52 3,39 3,15"
+                fill="none"
+                stroke="url(#lg1)"
+                stroke-width="1.3"
+              />
+              <rect
+                x="11"
+                y="21"
+                width="32"
+                height="5"
+                rx="1.5"
+                fill="url(#lg1)"
+              />
+              <rect
+                x="14"
+                y="26"
+                width="4"
+                height="12"
+                rx="1.5"
+                fill="url(#lg1)"
+                opacity=".85"
+              />
+              <rect
+                x="36"
+                y="26"
+                width="4"
+                height="12"
+                rx="1.5"
+                fill="url(#lg1)"
+                opacity=".85"
+              />
+            </svg>
+            <div>
+              <span class="logo-name">Nandhu FURNITURE</span>
+              <span class="logo-sub">Bangalore · Premium Craftsmanship</span>
+            </div>
+          </a>
+          <p>
+            Furniture that turns houses into homes. Crafted with love and skill
+            in the heart of Bangalore.
+          </p>
+        </div>
+        <div class="fc">
+          <h5>Collections</h5>
+          <ul>
+            <li><a href="#">Sofas &amp; Sectionals</a></li>
+            <li><a href="#">Dining Tables</a></li>
+            <li><a href="#">Bedroom Sets</a></li>
+            <li><a href="#">Wardrobes</a></li>
+            <li><a href="#">Custom Orders</a></li>
+          </ul>
+        </div>
+        <div class="fc">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#why">Craftsmanship</a></li>
+            <li><a href="#testi">Reviews</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="fc">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="tel:9035849570">+91 90358 49570</a></li>
+            <li>
+              <a href="mailto:nandhuengg8853@gmail.com"
+                >nandhuengg8853@gmail.com</a
+              >
+            </li>
+            <li><a href="#">Cheemasandra, Bangalore</a></li>
+            <li><a href="#">Pin: 560049</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fb-bot">
+        <p>
+          © 2025 <span>Nandhu Furniture</span>. All rights reserved. Bangalore,
+          Karnataka.
+        </p>
+        <p>Crafted with <span>♥</span> in Bangalore</p>
+      </div>
+    </footer>
+
+    <script>
+      // Scroll reveal
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) e.target.classList.add("on");
+          });
+        },
+        { threshold: 0.1 },
+      );
+      document
+        .querySelectorAll(".reveal, .rl, .rr")
+        .forEach((el) => io.observe(el));
+
+      // Counters
+      const co = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              const el = e.target,
+                target = +el.dataset.target;
+              let n = 0;
+              const step = target / 55;
+              const t = setInterval(() => {
+                n += step;
+                if (n >= target) {
+                  el.textContent = target + "+";
+                  clearInterval(t);
+                } else el.textContent = Math.floor(n) + "+";
+              }, 28);
+              co.unobserve(el);
+            }
+          });
+        },
+        { threshold: 0.5 },
+      );
+      document
+        .querySelectorAll("[data-target]")
+        .forEach((el) => co.observe(el));
+
+      // Form
+
+      function handleSubmit(e) {
+        e.preventDefault();
+        const m = document.getElementById("fmsg");
+        m.style.display = "block";
+        e.target.reset();
+        setTimeout(() => (m.style.display = "none"), 5000);
+      }
+    </script>
+  </body>
+</html>
